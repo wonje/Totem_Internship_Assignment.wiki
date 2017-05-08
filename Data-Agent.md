@@ -3,4 +3,4 @@
 
 
 ## PostgreSQL
-- You may refer to [this.](https://www.postgresql.org/)
+> You may refer to [this.](https://www.postgresql.org/)
