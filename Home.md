@@ -1,5 +1,5 @@
 ## What is TotemSpringMVC4?
-TotemSpringMVC4 allows you to read data from the given data set. Then store all of the data into Cassandra Database and display it as Highcharts on jsp file. The Highcharts will show Watts over time depending on devices. After that, every 5 minutes the input data during 5 minutes will be stored into PostgreSQL as an average value depending on totem devices. Then, it also will be shown as Highcharts on jsp file.
+TotemSpringMVC4 allows you to read data from the given data set. Then store all of the data into Cassandra Database and display it as Highcharts on jsp file. The Highcharts will show Watts over time depending on devices. Also, the inserted data to Cassandra during 5 minutes will be stored into PostgreSQL as an average value depending on totem devices. Then, it also will be shown as Highcharts on jsp file.
 
 ## Overview
 >Ubuntu 16.04.2 LTS
@@ -29,4 +29,4 @@ TotemSpringMVC4 allows you to read data from the given data set. Then store all 
 ### 3. Data Agent
 
 ## Role of APIs
-> It shows Highcharts for watts over time using collected data set. Moreover, it serves average watts depending on devices with collected data during every 5 minutes.
+> It shows Highcharts for watts over time using collected data set. Moreover, it serves average watts depending on totem devices with collected data during every 5 minutes.
