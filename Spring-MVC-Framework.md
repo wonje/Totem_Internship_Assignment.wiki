@@ -1,1 +1,1 @@
-> You may use the following pages. [1](https://spring.io/) [2](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-ann-restcontroller)
+> You may use the following pages. [[1]](https://spring.io/) [[2]](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-ann-restcontroller)
