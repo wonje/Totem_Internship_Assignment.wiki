@@ -1,6 +1,6 @@
 ## Cassandra
-- following [this.](http://cassandra.apache.org/)
+> You may refer to [this.](http://cassandra.apache.org/)
 
 
 ## PostgreSQL
-- following [this.](https://www.postgresql.org/)
+- You may refer to [this.](https://www.postgresql.org/)
