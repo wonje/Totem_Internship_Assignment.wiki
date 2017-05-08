@@ -21,15 +21,12 @@ TotemSpringMVC4 allows you to read data from the given data set. Then store all 
 - This is a database system to store average data values depending on totem devices.
 
 
-## Get Started!
->Environment Setup --> Readme.md can be used as 
-
-## Content --> mention detailed overview
-- data agent
-- tomcat
-- spring mvc framework
-
-what they were doing on their position?
+## Getting Started
+>Environment Setup
+- You can refer "Readme.md" for this project. 
+### 1. Spring MVC Framework
+### 2. Apache Tomcat 8
+### 3. Data Agent
 
 ## Role of APIs
 > Expected usage of each API?
