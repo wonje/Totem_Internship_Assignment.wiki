@@ -33,6 +33,7 @@ TotemSpringMVC4 allows you to read data from the given data set. Then store all 
 > The port number is 8088
 
 1. http://localhost:8088/
+
 Default website. The dispatcher servlet on Spring MVC calls it if the tomcat server on.
 
 2. http://localhost:8088/deviceInfo 
@@ -44,3 +45,8 @@ Request query "SELECT * FROM totem.deviceInfo WHERE timestamp >= 'startTime' AND
 
 Request query "INSERT INTO totem.deviceInfo (totemDevice, timeStamp, datePartition, date, amp, volt) VALUES (?,?,?,?,?,?) IF NOT EXISTS;" to Cassandra.
 
+3. http://localhost:8088/postgre
+
+>@RequestMapping(value = "/postgre", method = RequestMethod.GET)
+
+Request query "SELECT * FROM deviceInfo WHERE timestamp >= '0' AND timestamp <= 'currentTime' ORDER BY timestamp ASC" to PostgreSQL.
