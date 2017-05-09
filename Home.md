@@ -30,7 +30,7 @@ TotemSpringMVC4 allows you to read data from the given data set. Then store all 
 
 ## Role of APIs
 > RESTful API
-'''
+```
 > The port number is 8088
 1. http://localhost:8088/
 Default website. The dispatcher servlet on Spring MVC calls it if the tomcat server on.
@@ -41,4 +41,4 @@ Request query "SELECT * FROM totem.deviceInfo WHERE timestamp >= 'startTime' AND
 Request query "INSERT INTO totem.deviceInfo (totemDevice, timeStamp, datePartition, date, amp, volt) VALUES (?,?,?,?,?,?) IF NOT EXISTS;" to Cassandra.
 
 
-'''
+```
